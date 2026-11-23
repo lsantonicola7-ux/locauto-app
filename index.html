@@ -319,7 +319,7 @@ const HOURS = {
 "Grosseto|Grosseto": "Lun-Gio 09:00-13:00/14:30-17:30 · Ven 09:00-13:00/14:30-18:00 · Sab 09:00-13:00",
 "Prato|Prato": "Lun-Ven 08:30-12:30/14:30-18:30 · Sab 08:30-12:30",
 "Siena|Siena": "Lun-Ven 09:00-13:00/14:00-18:00 · Sab 09:00-13:00",
-"Napoli|Napoli Aeroporto": "Lun-Sab 08:00-23:00 · Dom 08:00-16:00",
+"Napoli|Napoli Aeroporto": "Lun-Dom 08:00-16:00",
 "Napoli|Napoli Centrale Stazione Ferroviaria": "Lun-Dom 07:00-21:00",
 "Napoli|Napoli Fuorigrotta": "Lun-Ven 08:30-13:00/14:00-18:00 · Sab 08:30-12:00",
 "Caserta|Caserta": "Lun-Ven 09:00-13:00/15:00-19:00 · Sab 09:00-13:00",
@@ -350,10 +350,10 @@ const HOURS = {
 "Catania|Catania San Giuseppe La Rena": "Lun-Ven 08:30-13:00/15:00-18:00 · Sab 08:30-13:00",
 "Palermo|Palermo Aeroporto": "Lun-Dom 08:00-23:59",
 "Palermo|Palermo Notarbartolo": "Lun-Sab 08:00-20:00",
-"Trapani|Trapani Aeroporto": "Lun-Dom 08:00-23:00",
+"Trapani|Trapani Aeroporto": "Lun 08:00-23:00 · Mar-Mer 08:00-20:00 · Gio-Dom 08:00-23:00",
 "Messina|Messina": "Lun-Ven 08:30-13:00/15:00-18:30 · Sab 08:30-13:00",
 "Milazzo|Milazzo": "Lun-Ven 08:30-13:00/15:00-18:30 · Sab 08:30-13:00",
-"Siracusa|Siracusa": "Lun-Ven 08:30-12:30/16:00-19:00 · Sab 08:30-12:30",
+"Siracusa|Siracusa": "Lun-Ven 08:30-12:30/15:30-18:30 · Sab 08:30-12:30",
 "Bari|Bari Aeroporto": "Lun-Dom 08:00-23:00",
 "Brindisi|Brindisi Aeroporto": "Lun-Dom 08:00-23:00",
 "Foggia|Foggia": "Lun-Ven 09:00-13:00/15:30-19:00 · Sab 09:00-13:00",
@@ -365,7 +365,7 @@ const HOURS = {
 "Olbia|Olbia Città": "Lun-Ven 08:00-18:00 · Sab 08:00-13:00",
 "Genova|Genova Aeroporto": "Lun-Sab 07:30-23:00 · Dom 08:00-23:00",
 "Genova|Genova Casaregis": "Lun-Ven 08:00-19:00 · Sab 08:00-12:00",
-"Imperia|Imperia Città": "Lun-Ven 08:30-12:30/14:30-18:30 · Sab 08:30-12:00",
+"Imperia|Imperia Città": "Lun-Mer 08:30-12:30/14:30-18:30 · Ven 08:30-12:30/14:30-18:30 · Sab 08:30-12:00",
 "La Spezia|La Spezia Città": "Lun-Ven 08:30-12:30/14:30-18:30 · Sab 08:30-12:30",
 "Ancona|Ancona": "Lun-Ven 09:00-13:00/14:00-18:00 · Sab 09:00-12:00",
 "Pesaro|Pesaro": "Lun-Ven 08:30-13:00/14:30-18:00 · Sab 08:30-12:30",
@@ -374,7 +374,7 @@ const HOURS = {
 "Terni|Terni": "Lun-Ven 08:30-13:00/14:30-18:00 · Sab 08:30-12:30",
 "Termoli|Termoli": "Lun-Ven 08:30-12:30/15:30-19:00 · Sab 08:30-12:30",
 "Lamezia Terme|Lamezia Terme Aeroporto": "Lun-Dom 08:00-23:00",
-"Reggio Calabria|Reggio Calabria Aeroporto": "Lun-Sab 08:00-20:30 · Dom 09:00-20:00",
+"Reggio Calabria|Reggio Calabria Aeroporto": "Lun-Dom 08:00-20:30",
 "Catanzaro|Catanzaro": "Lun-Ven 08:30-17:30 · Sab 08:30-12:30",
 "Cosenza|Cosenza Rende": "Lun-Ven 08:00-19:00 · Sab 08:00-13:00",
 "Matera|Matera": "Lun-Ven 08:30-13:00/14:30-18:00 · Sab 08:30-13:00",
@@ -387,7 +387,7 @@ const HOURS = {
 "Bari|Bari Stazione Centrale": "Lun-Dom 08:00-20:00",
 "Pescara|Pescara Aeroporto": "Lun-Gio 08:30-13:30/14:30-19:30 · Ven 08:30-13:30/17:00-22:30 · Sab 08:30-13:30/15:00-17:00 · Dom 08:30-14:00/15:30-17:30"
 };
-const UPDATED = "16/11/2026";
+const UPDATED = "23/11/2026";
 // Orari pianificati dallo staff (prevalgono su HOURS nel periodo indicato, poi si torna a HOURS automaticamente).
 // NON modificare né rimuovere le voci ancora attive: sono volute dal proprietario e differiscono di proposito dal sito ufficiale.
 // La sync settimanale aggiorna solo HOURS; una voce può essere rimossa solo dopo la sua data "to".
