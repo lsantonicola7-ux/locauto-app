@@ -291,7 +291,7 @@ const HOURS = {
 "Latina|Latina": "Lun-Ven 08:30-13:00/14:30-18:30 · Sab 08:30-12:30",
 "Pomezia|Pomezia": "Lun-Ven 07:30-13:00/15:00-18:00 · Sab 07:30-13:00",
 "Milano|Milano Malpensa Aeroporto Terminal 1": "Lun-Dom 07:00-23:59",
-"Milano|Milano Malpensa Aeroporto Terminal 2": "Lun-Dom 07:00-23:59",
+"Milano|Milano Malpensa Aeroporto Terminal 2": "Lun 07:00-23:59 · Mar-Dom 08:00-23:59",
 "Milano|Milano Linate Aeroporto": "Lun-Dom 07:00-23:59",
 "Milano|Milano Stazione Centrale": "Lun-Dom 08:00-20:00",
 "Milano|Milano Corvetto": "Lun-Ven 08:30-13:00/14:30-18:00 · Sab 08:30-12:30",
@@ -318,8 +318,8 @@ const HOURS = {
 "Arezzo|Arezzo": "Lun-Ven 09:00-13:00/14:30-18:00 · Sab 09:00-13:00",
 "Grosseto|Grosseto": "Lun-Gio 09:00-13:00/14:30-17:30 · Ven 09:00-13:00/14:30-18:00 · Sab 09:00-13:00",
 "Prato|Prato": "Lun-Ven 08:30-12:30/14:30-18:30 · Sab 08:30-12:30",
-"Siena|Siena": "Lun-Ven 09:00-13:00/14:00-18:00 · Sab 09:00-13:00",
-"Napoli|Napoli Aeroporto": "Lun-Dom 08:00-16:00",
+"Siena|Siena": "Lun 09:00-13:00/14:00-18:00 · Mer-Ven 09:00-13:00/14:00-18:00 · Sab 09:00-13:00",
+"Napoli|Napoli Aeroporto": "Lun 08:00-16:00 · Mar-Dom 08:00-23:00",
 "Napoli|Napoli Centrale Stazione Ferroviaria": "Lun-Dom 07:00-21:00",
 "Napoli|Napoli Fuorigrotta": "Lun-Ven 08:30-13:00/14:00-18:00 · Sab 08:30-12:00",
 "Caserta|Caserta": "Lun-Ven 09:00-13:00/15:00-19:00 · Sab 09:00-13:00",
@@ -365,7 +365,7 @@ const HOURS = {
 "Olbia|Olbia Città": "Lun-Ven 08:00-18:00 · Sab 08:00-13:00",
 "Genova|Genova Aeroporto": "Lun-Sab 07:30-23:00 · Dom 08:00-23:00",
 "Genova|Genova Casaregis": "Lun-Ven 08:00-19:00 · Sab 08:00-12:00",
-"Imperia|Imperia Città": "Lun-Mer 08:30-12:30/14:30-18:30 · Ven 08:30-12:30/14:30-18:30 · Sab 08:30-12:00",
+"Imperia|Imperia Città": "Lun-Ven 08:30-12:30/14:30-18:30 · Sab 08:30-12:00",
 "La Spezia|La Spezia Città": "Lun-Ven 08:30-12:30/14:30-18:30 · Sab 08:30-12:30",
 "Ancona|Ancona": "Lun-Ven 09:00-13:00/14:00-18:00 · Sab 09:00-12:00",
 "Pesaro|Pesaro": "Lun-Ven 08:30-13:00/14:30-18:00 · Sab 08:30-12:30",
@@ -387,7 +387,7 @@ const HOURS = {
 "Bari|Bari Stazione Centrale": "Lun-Dom 08:00-20:00",
 "Pescara|Pescara Aeroporto": "Lun-Gio 08:30-13:30/14:30-19:30 · Ven 08:30-13:30/17:00-22:30 · Sab 08:30-13:30/15:00-17:00 · Dom 08:30-14:00/15:30-17:30"
 };
-const UPDATED = "23/11/2026";
+const UPDATED = "30/11/2026";
 // Orari pianificati dallo staff (prevalgono su HOURS nel periodo indicato, poi si torna a HOURS automaticamente).
 // NON modificare né rimuovere le voci ancora attive: sono volute dal proprietario e differiscono di proposito dal sito ufficiale.
 // La sync settimanale aggiorna solo HOURS; una voce può essere rimossa solo dopo la sua data "to".
